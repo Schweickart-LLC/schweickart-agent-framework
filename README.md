@@ -1,6 +1,10 @@
 # AI Agents & Automation
 
-[Schweickart LLC](https://github.com/Schweickart-LLC) · [Run the workflow simulator](https://davidschweickart.github.io/schweickartequipment/projects/ai-agent-orchestration/) · [Explore 23 projects](https://davidschweickart.github.io/schweickartequipment/)
+[Industrial Research Agent](https://davidschweickart.github.io/schweickartequipment/apps/research/) — Investigate a company and export a cited brief.
+
+Supporting example below.
+
+[Schweickart LLC](https://github.com/Schweickart-LLC) · [Run the workflow simulator](https://davidschweickart.github.io/schweickartequipment/projects/ai-agent-orchestration/) · [Applications and examples](https://davidschweickart.github.io/schweickartequipment/)
 
 I use specialists to answer narrow questions and bring their findings together for a decision. A schedule can start a review. A calculator can test an assumption. A person still decides what to do with the result.
 
